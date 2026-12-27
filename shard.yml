@@ -1,0 +1,10 @@
+name: ara5199
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Play Atlas — trilingual catalog of the 99 ARA 51xx Video Games, Digital Worlds & Play agents with search and theme/role filters (ARA 5199, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5199:
+    main: src/main.cr
