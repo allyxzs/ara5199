@@ -1,0 +1,33 @@
+{
+ "n": 5199,
+ "name": "Play Atlas",
+ "function": "trilingual catalog of the 99 ARA 51xx Video Games, Digital Worlds & Play agents with search and theme/role filters",
+ "palette": "#ffd60a",
+ "layout": "console",
+ "port": 51990,
+ "defaults": [
+  99.0,
+  99.0,
+  20.0,
+  5.0
+ ],
+ "result": [
+  0.0,
+  0.0,
+  99.0,
+  100.0
+ ],
+ "inputs": [
+  "Agents in the catalog",
+  "Agents catalogued",
+  "Agents reviewed per pass",
+  "Review passes planned"
+ ],
+ "outputs": [
+  "Agents still to catalogue",
+  "Needed per pass",
+  "Projected catalogued",
+  "Catalogued share (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"20\" y=\"38\" width=\"80\" height=\"44\" rx=\"20\" fill=\"none\" stroke=\"#ffd60a\" stroke-width=\"6\"/><path d=\"M40 52 v16 M32 60 h16\" stroke=\"#ffd60a\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"74\" cy=\"54\" r=\"5\" fill=\"#ffd60a\"/><circle cx=\"86\" cy=\"66\" r=\"5\" fill=\"#ffd60a\"/><path d=\"M44 38 q16-18 32 0\" fill=\"none\" stroke=\"#ffd60a\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
